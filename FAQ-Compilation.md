@@ -18,7 +18,7 @@ Cause:
 
 Solution:
 * Votre programme doit **toujours** contenir une fonction principale `_main:`
-* Pour changer le nom de la fonction principale, éditer le branch final de fonction `_start` dans [`reset.S:162`](../src/reset.S) :
+* Pour changer le nom de la fonction principale, éditer le branch final de fonction `_start` dans [`reset.S:162`](../src/reset.S)
 
 > **Note:**
 > Voir la page wiki sur le Makefile et le fichier `src/README.md` pour plus d'informations.
